@@ -216,11 +216,13 @@ The index lists existing source files, including unfinished solutions. A test li
 | 383 | [Ransom Note](src/main/kotlin/com/shlapak/yaroslav/leetcode/problems/p0383/RansomNote.kt) | — | — |
 | 392 | [Is Subsequence](src/main/kotlin/com/shlapak/yaroslav/leetcode/problems/p0392/IsSubsequence.kt) | — | — |
 | 394 | [Decode String](src/main/kotlin/com/shlapak/yaroslav/leetcode/problems/p0394/DecodeString.kt) | strings | — |
+| 395 | [Longest Substring with At Least K Repeating Characters](src/main/kotlin/com/shlapak/yaroslav/leetcode/problems/p0395/LongestSubstringWithAtLeastKRepeatingCharacters.kt) | strings, divide-and-conquer, recursion | [LongestSubstringWithAtLeastKRepeatingCharactersTest](src/test/kotlin/com/shlapak/yaroslav/leetcode/problems/p0395/LongestSubstringWithAtLeastKRepeatingCharactersTest.kt) |
 | 402 | [Remove KDigits](src/main/kotlin/com/shlapak/yaroslav/leetcode/problems/p0402/RemoveKDigits.kt) | — | — |
 | 409 | [Longest Palindrome](src/main/kotlin/com/shlapak/yaroslav/leetcode/problems/p0409/LongestPalindrome.kt) | strings | — |
 | 415 | [Add Strings](src/main/kotlin/com/shlapak/yaroslav/leetcode/problems/p0415/AddStrings.kt) | strings | — |
 | 424 | [Longest Repeating Character Replacement](src/main/kotlin/com/shlapak/yaroslav/leetcode/problems/p0424/LongestRepeatingCharacterReplacement.kt) | — | — |
 | 438 | [Find All Anagrams In String](src/main/kotlin/com/shlapak/yaroslav/leetcode/problems/p0438/FindAllAnagramsInString.kt) | strings | [FindAllAnagramsInStringTest](src/test/kotlin/com/shlapak/yaroslav/leetcode/problems/p0438/FindAllAnagramsInStringTest.kt) |
+| 449 | [Serialize and Deserialize BST](src/main/kotlin/com/shlapak/yaroslav/leetcode/problems/p0449/SerializeAndDeserializeBst.kt) | trees, design, stack | [SerializeAndDeserializeBstTest](src/test/kotlin/com/shlapak/yaroslav/leetcode/problems/p0449/SerializeAndDeserializeBstTest.kt) |
 | 452 | [Minimum Number Of Arrows To Burst Ballons](src/main/kotlin/com/shlapak/yaroslav/leetcode/problems/p0452/MinimumNumberOfArrowsToBurstBallons.kt) | — | — |
 | 454 | [Four Sum2](src/main/kotlin/com/shlapak/yaroslav/leetcode/problems/p0454/FourSum2.kt) | arrays | — |
 | 456 | [Task132 Pattern](src/main/kotlin/com/shlapak/yaroslav/leetcode/problems/p0456/Task132Pattern.kt) | — | — |
@@ -235,7 +237,7 @@ The index lists existing source files, including unfinished solutions. A test li
 | 572 | [Subtree Of Another Tree](src/main/kotlin/com/shlapak/yaroslav/leetcode/problems/p0572/SubtreeOfAnotherTree.kt) | trees | — |
 | 623 | [Add One Row To Tree](src/main/kotlin/com/shlapak/yaroslav/leetcode/problems/p0623/AddOneRowToTree.kt) | trees | [CompilationRepairsTest](src/test/kotlin/com/shlapak/yaroslav/leetcode/regressions/CompilationRepairsTest.kt) |
 | 648 | [Replace Words](src/main/kotlin/com/shlapak/yaroslav/leetcode/problems/p0648/ReplaceWords.kt) | strings, trie | [CompilationRepairsTest](src/test/kotlin/com/shlapak/yaroslav/leetcode/regressions/CompilationRepairsTest.kt) |
-| 653 | [Two Sum4](src/main/kotlin/com/shlapak/yaroslav/leetcode/problems/p0653/TwoSum4.kt) | arrays | — |
+| 653 | [Two Sum4](src/main/kotlin/com/shlapak/yaroslav/leetcode/problems/p0653/TwoSum4.kt) | trees, depth-first-search, hash-table | [TwoSum4Test](src/test/kotlin/com/shlapak/yaroslav/leetcode/problems/p0653/TwoSum4Test.kt) |
 | 654 | [Maximum Binary Tree](src/main/kotlin/com/shlapak/yaroslav/leetcode/problems/p0654/MaximumBinaryTree.kt) | trees, monotonic stack | [MaximumBinaryTreeTest](src/test/kotlin/com/shlapak/yaroslav/leetcode/problems/p0654/MaximumBinaryTreeTest.kt) |
 | 658 | [Closest KElements](src/main/kotlin/com/shlapak/yaroslav/leetcode/problems/p0658/ClosestKElements.kt) | — | — |
 | 670 | [Max Swap](src/main/kotlin/com/shlapak/yaroslav/leetcode/problems/p0670/MaxSwap.kt) | — | [CompilationRepairsTest](src/test/kotlin/com/shlapak/yaroslav/leetcode/regressions/CompilationRepairsTest.kt) |
@@ -252,6 +254,7 @@ The index lists existing source files, including unfinished solutions. A test li
 | 739 | [Daily Temperatures](src/main/kotlin/com/shlapak/yaroslav/leetcode/problems/p0739/DailyTemperatures.kt) | — | — |
 | 752 | [Open The Lock](src/main/kotlin/com/shlapak/yaroslav/leetcode/problems/p0752/OpenTheLock.kt) | — | — |
 | 779 | [K-th Symbol in Grammar](src/main/kotlin/com/shlapak/yaroslav/leetcode/problems/p0779/KThSymbolInGrammar.kt) | bit-manipulation, recursion | [KThSymbolInGrammarTest](src/test/kotlin/com/shlapak/yaroslav/leetcode/problems/p0779/KThSymbolInGrammarTest.kt) |
+| 785 | [Is Graph Bipartite?](src/main/kotlin/com/shlapak/yaroslav/leetcode/problems/p0785/IsGraphBipartite.kt) | graphs, breadth-first-search, depth-first-search, union-find | [IsGraphBipartiteTest](src/test/kotlin/com/shlapak/yaroslav/leetcode/problems/p0785/IsGraphBipartiteTest.kt) |
 | 797 | [All Paths From Source To Target](src/main/kotlin/com/shlapak/yaroslav/leetcode/problems/p0797/AllPathsFromSourceToTarget.kt) | graphs | — |
 | 814 | [Binary Tree Pruning](src/main/kotlin/com/shlapak/yaroslav/leetcode/problems/p0814/BinaryTreePruning.kt) | trees | [CompilationRepairsTest](src/test/kotlin/com/shlapak/yaroslav/leetcode/regressions/CompilationRepairsTest.kt) |
 | 821 | [Shortest Distance To ACharacter](src/main/kotlin/com/shlapak/yaroslav/leetcode/problems/p0821/ShortestDistanceToACharacter.kt) | — | — |
@@ -262,11 +265,15 @@ The index lists existing source files, including unfinished solutions. A test li
 | 876 | [Middle Of Linked List](src/main/kotlin/com/shlapak/yaroslav/leetcode/problems/p0876/MiddleOfLinkedList.kt) | linked-lists | — |
 | 883 | [Projection Area of 3D Shapes](src/main/kotlin/com/shlapak/yaroslav/leetcode/problems/p0883/ProjectionAreaOf3DShapes.kt) | arrays, geometry, matrix | [ProjectionAreaOf3DShapesTest](src/test/kotlin/com/shlapak/yaroslav/leetcode/problems/p0883/ProjectionAreaOf3DShapesTest.kt) |
 | 904 | [Fruit Into Buckets](src/main/kotlin/com/shlapak/yaroslav/leetcode/problems/p0904/FruitIntoBuckets.kt) | — | [CompilationRepairsTest](src/test/kotlin/com/shlapak/yaroslav/leetcode/regressions/CompilationRepairsTest.kt) |
+| 912 | [Sort an Array](src/main/kotlin/com/shlapak/yaroslav/leetcode/problems/p0912/SortAnArray.kt) | arrays, sorting, heap, divide-and-conquer | [SortAnArrayTest](src/test/kotlin/com/shlapak/yaroslav/leetcode/problems/p0912/SortAnArrayTest.kt) |
 | 917 | [Reverse Only Letters](src/main/kotlin/com/shlapak/yaroslav/leetcode/problems/p0917/ReverseOnlyLetters.kt) | strings | — |
 | 932 | [Beautiful Array](src/main/kotlin/com/shlapak/yaroslav/leetcode/problems/p0932/BeautifulArray.kt) | arrays, math, divide-and-conquer | [BeautifulArrayTest](src/test/kotlin/com/shlapak/yaroslav/leetcode/problems/p0932/BeautifulArrayTest.kt) |
 | 934 | [Shortest Bridge](src/main/kotlin/com/shlapak/yaroslav/leetcode/problems/p0934/ShortestBridge.kt) | graphs | — |
 | 935 | [Knight Dialler](src/main/kotlin/com/shlapak/yaroslav/leetcode/problems/p0935/KnightDialler.kt) | — | — |
+| 938 | [Range Sum of BST](src/main/kotlin/com/shlapak/yaroslav/leetcode/problems/p0938/RangeSumOfBST.kt) | trees, binary-search-tree, depth-first-search | [RangeSumOfBSTTest](src/test/kotlin/com/shlapak/yaroslav/leetcode/problems/p0938/RangeSumOfBSTTest.kt) |
 | 948 | [Bag Of Tokens](src/main/kotlin/com/shlapak/yaroslav/leetcode/problems/p0946/BagOfTokens.kt) | — | — |
+| 951 | [Flip Equivalent Binary Trees](src/main/kotlin/com/shlapak/yaroslav/leetcode/problems/p0951/FlipEquivalentBinaryTrees.kt) | trees, depth-first-search | [FlipEquivalentBinaryTreesTest](src/test/kotlin/com/shlapak/yaroslav/leetcode/problems/p0951/FlipEquivalentBinaryTreesTest.kt) |
+| 979 | [Distribute Coins in Binary Tree](src/main/kotlin/com/shlapak/yaroslav/leetcode/problems/p0979/DistributeCoinsInBinaryTree.kt) | trees, depth-first-search | [DistributeCoinsInBinaryTreeTest](src/test/kotlin/com/shlapak/yaroslav/leetcode/problems/p0979/DistributeCoinsInBinaryTreeTest.kt) |
 | 962 | [Maximum Width Ramp](src/main/kotlin/com/shlapak/yaroslav/leetcode/problems/p0962/MaximumWidthRamp.kt) | arrays, two-pointers, monotonic-stack | [MaximumWidthRampTest](src/test/kotlin/com/shlapak/yaroslav/leetcode/problems/p0962/MaximumWidthRampTest.kt) |
 | 974 | [Subarray Sums Divisible by K](src/main/kotlin/com/shlapak/yaroslav/leetcode/problems/p0974/SubarraySumsDivisibleByK.kt) | arrays, hash-table, prefix-sum | [SubarraySumsDivisibleByKTest](src/test/kotlin/com/shlapak/yaroslav/leetcode/problems/p0974/SubarraySumsDivisibleByKTest.kt) |
 | 977 | [Squares Of Sorted Array](src/main/kotlin/com/shlapak/yaroslav/leetcode/problems/p0977/SquaresOfSortedArray.kt) | arrays | — |
@@ -274,12 +281,15 @@ The index lists existing source files, including unfinished solutions. A test li
 | 990 | [Satisfiability of Equality Equations](src/main/kotlin/com/shlapak/yaroslav/leetcode/problems/p0990/SatisfiabilityOfEqualityEquations.kt) | union-find, graphs | [SatisfiabilityOfEqualityEquationsTest](src/test/kotlin/com/shlapak/yaroslav/leetcode/problems/p0990/SatisfiabilityOfEqualityEquationsTest.kt) |
 | 994 | [Rooting Oranges](src/main/kotlin/com/shlapak/yaroslav/leetcode/problems/p0994/RootingOranges.kt) | graphs | — |
 | 997 | [Find The Town Judge](src/main/kotlin/com/shlapak/yaroslav/leetcode/problems/p0997/FindTheTownJudge.kt) | graphs | — |
+| 1008 | [Construct Binary Search Tree from Preorder Traversal](src/main/kotlin/com/shlapak/yaroslav/leetcode/problems/p1008/ConstructBinarySearchTreeFromPreorderTraversal.kt) | trees, binary-search-tree, depth-first-search | [ConstructBinarySearchTreeFromPreorderTraversalTest](src/test/kotlin/com/shlapak/yaroslav/leetcode/problems/p1008/ConstructBinarySearchTreeFromPreorderTraversalTest.kt) |
 | 1011 | [Capacity To Ship Packages Within DDays](src/main/kotlin/com/shlapak/yaroslav/leetcode/problems/p1011/CapacityToShipPackagesWithinDDays.kt) | — | — |
 | 1046 | [Last Stone Weight](src/main/kotlin/com/shlapak/yaroslav/leetcode/problems/p1046/LastStoneWeight.kt) | — | — |
 | 1144 | [Decrease Elements To Make Array Zigzag](src/main/kotlin/com/shlapak/yaroslav/leetcode/problems/p1144/DecreaseElementsToMakeArrayZigzag.kt) | arrays, greedy | [DecreaseElementsToMakeArrayZigzagTest](src/test/kotlin/com/shlapak/yaroslav/leetcode/problems/p1144/DecreaseElementsToMakeArrayZigzagTest.kt) |
 | 1232 | [Check If It Is a Straight Line](src/main/kotlin/com/shlapak/yaroslav/leetcode/problems/p1232/CheckIfItIsAStraightLine.kt) | arrays, math, geometry | [CheckIfItIsAStraightLineTest](src/test/kotlin/com/shlapak/yaroslav/leetcode/problems/p1232/CheckIfItIsAStraightLineTest.kt) |
 | 1233 | [Remove Sub-Folders from the Filesystem](src/main/kotlin/com/shlapak/yaroslav/leetcode/problems/p1233/RemoveSubFoldersFromTheFilesystem.kt) | strings, sorting | [RemoveSubFoldersFromTheFilesystemTest](src/test/kotlin/com/shlapak/yaroslav/leetcode/problems/p1233/RemoveSubFoldersFromTheFilesystemTest.kt) |
+| 1234 | [Replace the Substring for Balanced String](src/main/kotlin/com/shlapak/yaroslav/leetcode/problems/p1234/ReplaceTheSubstringForBalancedString.kt) | strings, sliding-window | [ReplaceTheSubstringForBalancedStringTest](src/test/kotlin/com/shlapak/yaroslav/leetcode/problems/p1234/ReplaceTheSubstringForBalancedStringTest.kt) |
 | 1288 | [Remove Covered Intervals](src/main/kotlin/com/shlapak/yaroslav/leetcode/problems/p1288/RemoveCoveredIntervals.kt) | arrays | — |
+| 1305 | [All Elements in Two Binary Search Trees](src/main/kotlin/com/shlapak/yaroslav/leetcode/problems/p1305/AllElementsInTwoBinarySearchTrees.kt) | trees, sorting | [AllElementsInTwoBinarySearchTreesTest](src/test/kotlin/com/shlapak/yaroslav/leetcode/problems/p1305/AllElementsInTwoBinarySearchTreesTest.kt) |
 | 1306 | [Jump Game3](src/main/kotlin/com/shlapak/yaroslav/leetcode/problems/p1306/JumpGame3.kt) | — | — |
 | 1328 | [Break APalindrome](src/main/kotlin/com/shlapak/yaroslav/leetcode/problems/p1328/BreakAPalindrome.kt) | strings | — |
 | 1339 | [Maximum Product Of Splitted Binary Tree](src/main/kotlin/com/shlapak/yaroslav/leetcode/problems/p1339/MaximumProductOfSplittedBinaryTree.kt) | trees | — |
@@ -296,6 +306,7 @@ The index lists existing source files, including unfinished solutions. A test li
 | 1768 | [Merge Strings Alternately](src/main/kotlin/com/shlapak/yaroslav/leetcode/problems/p1768/MergeStringsAlternately.kt) | strings | — |
 | 1769 | [Minimum Number Of Operations To Move All Balls To Each Box](src/main/kotlin/com/shlapak/yaroslav/leetcode/problems/p1769/MinimumNumberOfOperationsToMoveAllBallsToEachBox.kt) | — | — |
 | 1791 | [Find Center Of Star Graph](src/main/kotlin/com/shlapak/yaroslav/leetcode/problems/p1791/FindCenterOfStarGraph.kt) | graphs | — |
+| 1823 | [Find the Winner of the Circular Game](src/main/kotlin/com/shlapak/yaroslav/leetcode/problems/p1823/FindTheWinnerOfTheCircularGame.kt) | recursion, math | [FindTheWinnerOfTheCircularGameTest](src/test/kotlin/com/shlapak/yaroslav/leetcode/problems/p1823/FindTheWinnerOfTheCircularGameTest.kt) |
 | 1834 | [Single-Threaded CPU](src/main/kotlin/com/shlapak/yaroslav/leetcode/problems/p1834/SingleThreadedCPU.kt) | arrays, sorting, heap, simulation | [SingleThreadedCPUTest](src/test/kotlin/com/shlapak/yaroslav/leetcode/problems/p1834/SingleThreadedCPUTest.kt) |
 | 1855 | [Maximum Distance Between APair Of Values](src/main/kotlin/com/shlapak/yaroslav/leetcode/problems/p1855/MaximumDistanceBetweenAPairOfValues.kt) | — | [CompilationRepairsTest](src/test/kotlin/com/shlapak/yaroslav/leetcode/regressions/CompilationRepairsTest.kt) |
 | 1913 | [Maximum Product Difference Between Two Pairs](src/main/kotlin/com/shlapak/yaroslav/leetcode/problems/p1913/MaximumProductDifferenceBetweenTwoPairs.kt) | — | — |
