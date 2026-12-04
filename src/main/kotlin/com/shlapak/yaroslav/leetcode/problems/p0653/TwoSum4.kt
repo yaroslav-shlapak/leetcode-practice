@@ -11,6 +11,7 @@ import com.shlapak.yaroslav.leetcode.common.TreeNode
  */
 class TwoSum4 {
 
+    /** Collects complements and values, then checks for a pair. O(n) time and space. */
     class MySolution {
         fun findTarget(root: TreeNode?, k: Int): Boolean {
             val diff = mutableMapOf<Int, Int>()
@@ -34,6 +35,7 @@ class TwoSum4 {
         }
     }
 
+    /** Checks previously visited values during DFS. O(n) expected time and O(n) space. */
     class Optimized {
         fun findTarget(root: TreeNode?, k: Int): Boolean {
             val set = mutableSetOf<Int>()
@@ -48,6 +50,7 @@ class TwoSum4 {
         }
     }
 
+    /** Collects values in order, then searches with a set. O(n) expected time and O(n) space. */
     class BruteForce {
         fun findTarget(root: TreeNode?, k: Int): Boolean {
             val list = mutableListOf<Int>()
