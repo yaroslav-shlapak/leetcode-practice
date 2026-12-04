@@ -11,6 +11,36 @@ import com.shlapak.yaroslav.leetcode.common.ListNode
  */
 class RemoveNodesFromLinkedList {
     /**
+     * Scans the nodes to the right of each node and unlinks it if a greater value is found.
+     * Reuses and relinks the input nodes; equal values do not cause removal.
+     *
+     * Time: O(n²) in the worst case. Space: O(1).
+     */
+    class BruteForce {
+        fun removeNodes(head: ListNode?): ListNode? {
+            val dummy = ListNode(0)
+            dummy.next = head
+            var previous = dummy
+            var current = head
+
+            while (current != null) {
+                var next = current.next
+                while (next != null && next.`val` <= current.`val`) {
+                    next = next.next
+                }
+
+                if (next != null) {
+                    previous.next = current.next
+                } else {
+                    previous = current
+                }
+                current = current.next
+            }
+            return dummy.next
+        }
+    }
+
+    /**
      * Reverses the list, then filters and restores its order in the same pass.
      * Reuses and relinks the input nodes.
      *

@@ -7,6 +7,7 @@ import io.kotest.matchers.shouldBe
 /** Tests all approaches in [RemoveNodesFromLinkedList]. */
 class RemoveNodesFromLinkedListTest : FreeSpec({
     val solutions = listOf(
+        "brute force" to RemoveNodesFromLinkedList.BruteForce()::removeNodes,
         "two-pass reversal" to RemoveNodesFromLinkedList.ReverseTwoPasses()::removeNodes,
         "three-pass reversal" to RemoveNodesFromLinkedList.ReverseThreePasses()::removeNodes,
         "monotonic stack" to RemoveNodesFromLinkedList.MonotonicStack()::removeNodes,
