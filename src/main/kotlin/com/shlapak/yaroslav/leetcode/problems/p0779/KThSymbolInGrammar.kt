@@ -9,6 +9,48 @@ package com.shlapak.yaroslav.leetcode.problems.p0779
  */
 class KThSymbolInGrammar {
     /**
+     * Walks from the requested position to the first symbol, counting each even-positioned
+     * child that flips its parent. An odd number of flips yields 1.
+     *
+     * Time: O(log k). Space: O(1).
+     */
+    class IterativeFlipCount {
+        fun kthGrammar(n: Int, k: Int): Int {
+            var position = k
+            var flips = 0
+
+            while (position > 1) {
+                if (position % 2 == 0) {
+                    flips++
+                }
+                position = (position + 1) / 2
+            }
+
+            // The first symbol is 0. Each flip changes 0 to 1 or 1 to 0.
+            return flips % 2
+        }
+    }
+
+    /**
+     * Counts how often an even-positioned child flips its parent while tracing back to
+     * the first symbol, which is 0. An odd number of flips yields 1.
+     *
+     * Time: O(log k). Space: O(log k) for the recursion stack.
+     */
+    class RecursiveFlipCount {
+        fun kthGrammar(n: Int, k: Int): Int {
+            fun countFlips(position: Int, flips: Int): Int {
+                if (position == 1) return flips % 2
+
+                val nextFlips = if (position % 2 == 0) flips + 1 else flips
+                return countFlips((position + 1) / 2, nextFlips)
+            }
+
+            return countFlips(k, 0)
+        }
+    }
+
+    /**
      * Traces the symbol to its parent in the preceding row. The first child equals its
      * parent, while the second child flips it.
      *

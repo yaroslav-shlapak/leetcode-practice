@@ -3,11 +3,13 @@ package com.shlapak.yaroslav.leetcode.problems.p0779
 import io.kotest.core.spec.style.FreeSpec
 import io.kotest.matchers.shouldBe
 
-/** Tests [KThSymbolInGrammar.BitParity] and [KThSymbolInGrammar.Recursion]. */
+/** Tests the bit parity, parent recursion, and iterative and recursive flip-count approaches. */
 class KThSymbolInGrammarTest : FreeSpec({
     val solutions = listOf(
         "bit parity" to KThSymbolInGrammar.BitParity()::kthGrammar,
         "recursion" to KThSymbolInGrammar.Recursion()::kthGrammar,
+        "recursive flip count" to KThSymbolInGrammar.RecursiveFlipCount()::kthGrammar,
+        "iterative flip count" to KThSymbolInGrammar.IterativeFlipCount()::kthGrammar,
     )
 
     solutions.forEach { (name, solution) ->
