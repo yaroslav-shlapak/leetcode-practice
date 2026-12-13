@@ -8,31 +8,42 @@ package com.shlapak.yaroslav.leetcode.problems.p0680
  * @see <a href="https://leetcode.com/problems/valid-palindrome-ii/">Problem statement</a>
  */
 class ValidPalindrome2 {
-    fun validPalindrome(s: String): Boolean {
-        var r = s.length - 1
-        var l = 0
-        while (r > l) {
-            if (s[r] != s[l]) {
-                return validPalindrome(s, r - 1, l) || validPalindrome(s, r, l + 1)
+    fun validPalindrome(s: String): Boolean = TwoPointers().validPalindrome(s)
+
+    /**
+     * Scans inward and checks both possible deletions at the first mismatch.
+     *
+     * Time: O(n), where n is the length of the string.
+     * Space: O(1).
+     */
+    class TwoPointers {
+        fun validPalindrome(s: String): Boolean {
+            var left = 0
+            var right = s.lastIndex
+
+            while (left < right) {
+                if (s[left] != s[right]) {
+                    return isPalindrome(s, left + 1, right) ||
+                        isPalindrome(s, left, right - 1)
+                }
+                left++
+                right--
             }
-            r--
-            l++
+
+            return true
         }
 
-        return true
-    }
+        private fun isPalindrome(s: String, start: Int, end: Int): Boolean {
+            var left = start
+            var right = end
 
-    private fun validPalindrome(s: String, right: Int, left: Int): Boolean {
-        var r = right
-        var l = left
-        while (r > l) {
-            if (s[r] != s[l]) {
-                return false
+            while (left < right) {
+                if (s[left] != s[right]) return false
+                left++
+                right--
             }
-            r--
-            l++
-        }
 
-        return true
+            return true
+        }
     }
 }

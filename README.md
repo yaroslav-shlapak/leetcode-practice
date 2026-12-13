@@ -241,7 +241,7 @@ The index lists existing source files, including unfinished solutions. A test li
 | 654 | [Maximum Binary Tree](src/main/kotlin/com/shlapak/yaroslav/leetcode/problems/p0654/MaximumBinaryTree.kt) | trees, monotonic stack | [MaximumBinaryTreeTest](src/test/kotlin/com/shlapak/yaroslav/leetcode/problems/p0654/MaximumBinaryTreeTest.kt) |
 | 658 | [Closest KElements](src/main/kotlin/com/shlapak/yaroslav/leetcode/problems/p0658/ClosestKElements.kt) | — | — |
 | 670 | [Max Swap](src/main/kotlin/com/shlapak/yaroslav/leetcode/problems/p0670/MaxSwap.kt) | — | [CompilationRepairsTest](src/test/kotlin/com/shlapak/yaroslav/leetcode/regressions/CompilationRepairsTest.kt) |
-| 680 | [Valid Palindrome2](src/main/kotlin/com/shlapak/yaroslav/leetcode/problems/p0680/ValidPalindrome2.kt) | strings | — |
+| 680 | [Valid Palindrome II](src/main/kotlin/com/shlapak/yaroslav/leetcode/problems/p0680/ValidPalindrome2.kt) | strings, two-pointers | [ValidPalindrome2Test](src/test/kotlin/com/shlapak/yaroslav/leetcode/problems/p0680/ValidPalindrome2Test.kt) |
 | 682 | [Baseball Game](src/main/kotlin/com/shlapak/yaroslav/leetcode/problems/p0682/BaseballGame.kt) | — | — |
 | 692 | [Top KFrequent Words](src/main/kotlin/com/shlapak/yaroslav/leetcode/problems/p0692/TopKFrequentWords.kt) | strings | — |
 | 702 | [Search In Sorted Array Of Unknown Size](src/main/kotlin/com/shlapak/yaroslav/leetcode/problems/p0702/SearchInSortedArrayOfUnknownSize.kt) | arrays, binary-search | — |
