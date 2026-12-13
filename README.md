@@ -303,6 +303,7 @@ The index lists existing source files, including unfinished solutions. A test li
 | 1475 | [Final Prices With Special Discount In Shop](src/main/kotlin/com/shlapak/yaroslav/leetcode/problems/p1475/FinalPricesWithSpecialDiscountInShop.kt) | — | — |
 | 1534 | [Count Good Triplets](src/main/kotlin/com/shlapak/yaroslav/leetcode/problems/p1534/CountGoodTriplets.kt) | arrays | [CompilationRepairsTest](src/test/kotlin/com/shlapak/yaroslav/leetcode/regressions/CompilationRepairsTest.kt) |
 | 1574 | [Shortest Subarray To Be Removed To Make Array Sorted](src/main/kotlin/com/shlapak/yaroslav/leetcode/problems/p1574/ShortestSubarrayToBeRemovedToMakeArraySorted.kt) | arrays | — |
+| 1657 | [Determine if Two Strings Are Close](src/main/kotlin/com/shlapak/yaroslav/leetcode/problems/p1657/DetermineIfTwoStringsAreClose.kt) | strings, sorting, counting | [DetermineIfTwoStringsAreCloseTest](src/test/kotlin/com/shlapak/yaroslav/leetcode/problems/p1657/DetermineIfTwoStringsAreCloseTest.kt) |
 | 1743 | [Restore The Array From Adjacent Pairs](src/main/kotlin/com/shlapak/yaroslav/leetcode/problems/p1743/RestoreTheArrayFromAdjacentPairs.kt) | arrays | — |
 | 1768 | [Merge Strings Alternately](src/main/kotlin/com/shlapak/yaroslav/leetcode/problems/p1768/MergeStringsAlternately.kt) | strings | — |
 | 1769 | [Minimum Number Of Operations To Move All Balls To Each Box](src/main/kotlin/com/shlapak/yaroslav/leetcode/problems/p1769/MinimumNumberOfOperationsToMoveAllBallsToEachBox.kt) | — | — |
