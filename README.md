@@ -240,7 +240,7 @@ The index lists existing source files, including unfinished solutions. A test li
 | 648 | [Replace Words](src/main/kotlin/com/shlapak/yaroslav/leetcode/problems/p0648/ReplaceWords.kt) | strings, trie | [CompilationRepairsTest](src/test/kotlin/com/shlapak/yaroslav/leetcode/regressions/CompilationRepairsTest.kt) |
 | 653 | [Two Sum4](src/main/kotlin/com/shlapak/yaroslav/leetcode/problems/p0653/TwoSum4.kt) | trees, depth-first-search, hash-table | [TwoSum4Test](src/test/kotlin/com/shlapak/yaroslav/leetcode/problems/p0653/TwoSum4Test.kt) |
 | 654 | [Maximum Binary Tree](src/main/kotlin/com/shlapak/yaroslav/leetcode/problems/p0654/MaximumBinaryTree.kt) | trees, monotonic stack | [MaximumBinaryTreeTest](src/test/kotlin/com/shlapak/yaroslav/leetcode/problems/p0654/MaximumBinaryTreeTest.kt) |
-| 658 | [Closest KElements](src/main/kotlin/com/shlapak/yaroslav/leetcode/problems/p0658/ClosestKElements.kt) | — | — |
+| 658 | [Find K Closest Elements](src/main/kotlin/com/shlapak/yaroslav/leetcode/problems/p0658/FindKClosestElements.kt) | arrays, binary-search, two pointers, heap | [FindKClosestElementsTest](src/test/kotlin/com/shlapak/yaroslav/leetcode/problems/p0658/FindKClosestElementsTest.kt) |
 | 670 | [Max Swap](src/main/kotlin/com/shlapak/yaroslav/leetcode/problems/p0670/MaxSwap.kt) | — | [CompilationRepairsTest](src/test/kotlin/com/shlapak/yaroslav/leetcode/regressions/CompilationRepairsTest.kt) |
 | 680 | [Valid Palindrome II](src/main/kotlin/com/shlapak/yaroslav/leetcode/problems/p0680/ValidPalindrome2.kt) | strings, two-pointers | [ValidPalindrome2Test](src/test/kotlin/com/shlapak/yaroslav/leetcode/problems/p0680/ValidPalindrome2Test.kt) |
 | 682 | [Baseball Game](src/main/kotlin/com/shlapak/yaroslav/leetcode/problems/p0682/BaseballGame.kt) | — | — |
