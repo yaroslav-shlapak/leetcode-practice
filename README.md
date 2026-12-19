@@ -197,6 +197,7 @@ The index lists existing source files, including unfinished solutions. A test li
 | 235 | [Lowest Common Ancestor](src/main/kotlin/com/shlapak/yaroslav/leetcode/problems/p0235/LowestCommonAncestor.kt) | — | — |
 | 236 | [Lowest Common Ancestor](src/main/kotlin/com/shlapak/yaroslav/leetcode/problems/p0236/LowestCommonAncestor.kt) | — | — |
 | 238 | [Product Of Array Except Self](src/main/kotlin/com/shlapak/yaroslav/leetcode/problems/p0238/ProductOfArrayExceptSelf.kt) | arrays | — |
+| 240 | [Search a 2D Matrix II](src/main/kotlin/com/shlapak/yaroslav/leetcode/problems/p0240/SearchA2DMatrixII.kt) | arrays, matrix | [SearchA2DMatrixIITest](src/test/kotlin/com/shlapak/yaroslav/leetcode/problems/p0240/SearchA2DMatrixIITest.kt) |
 | 242 | [Valid Anagram](src/main/kotlin/com/shlapak/yaroslav/leetcode/problems/p0242/ValidAnagram.kt) | strings | [ValidAnagramTest](src/test/kotlin/com/shlapak/yaroslav/leetcode/problems/p0242/ValidAnagramTest.kt) |
 | 257 | [Binary Tree Paths](src/main/kotlin/com/shlapak/yaroslav/leetcode/problems/p0257/BinaryTreePaths.kt) | trees | — |
 | 258 | [Add Digits](src/main/kotlin/com/shlapak/yaroslav/leetcode/problems/p0258/AddDigits.kt) | — | — |
