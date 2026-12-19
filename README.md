@@ -327,6 +327,7 @@ The index lists existing source files, including unfinished solutions. A test li
 | 2337 | [Move Pieces To Obtain AString](src/main/kotlin/com/shlapak/yaroslav/leetcode/problems/p2337/MovePiecesToObtainAString.kt) | strings | — |
 | 2390 | [Removing Stars From String](src/main/kotlin/com/shlapak/yaroslav/leetcode/problems/p2390/RemovingStarsFromString.kt) | strings | — |
 | 2487 | [Remove Nodes From Linked List](src/main/kotlin/com/shlapak/yaroslav/leetcode/problems/p2487/RemoveNodesFromLinkedList.kt) | linked-lists, stacks | [RemoveNodesFromLinkedListTest](src/test/kotlin/com/shlapak/yaroslav/leetcode/problems/p2487/RemoveNodesFromLinkedListTest.kt) |
+| 2516 | [Take K of Each Character From Left and Right](src/main/kotlin/com/shlapak/yaroslav/leetcode/problems/p2516/TakeKOfEachCharacterFromLeftAndRight.kt) | strings, sliding-window | [TakeKOfEachCharacterFromLeftAndRightTest](src/test/kotlin/com/shlapak/yaroslav/leetcode/problems/p2516/TakeKOfEachCharacterFromLeftAndRightTest.kt) |
 | 2606 | [Find Substring With Max Cost](src/main/kotlin/com/shlapak/yaroslav/leetcode/problems/p2606/FindSubstringWithMaxCost.kt) | trees, strings | — |
 | 2657 | [Find Common Prefix](src/main/kotlin/com/shlapak/yaroslav/leetcode/problems/p2657/FindCommonPrefix.kt) | — | — |
 | 2707 | [Extra Characters in a String](src/main/kotlin/com/shlapak/yaroslav/leetcode/problems/p2707/ExtraCharactersInAString.kt) | strings, dynamic-programming | [ExtraCharactersInAStringTest](src/test/kotlin/com/shlapak/yaroslav/leetcode/problems/p2707/ExtraCharactersInAStringTest.kt) |
